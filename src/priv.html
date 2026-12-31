@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>АААААААААААААААААААААААА</title>
+    <style>
+      @keyframes fadein {
+        0% {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(20px);
+        }
+      }
+
+      h1,
+      h2 {
+        margin-top: 100px;
+        text-align: center;
+        opacity: 0;
+      }
+
+      .fade {
+        animation: fadein 3s forwards;
+      }
+
+      button{
+        margin-top: 200px;
+        width: 100%;
+        font-size: 5rem;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <button onclick="playThis()">жмякалка</button>
+    <h2 class="text">ПРИВЕТ КОНФА</h2>
+    <h1 class="text">ХОРОШЕГО ВЕЧЕРА</h1>
+
+    <script>
+      function playThis() {
+        setTimeout(() => {
+          document.querySelectorAll(".text").forEach((element) => {
+            element.classList.add("fade");
+          });
+        }, 3000);
+      }
+    </script>
+  </body>
+</html>
